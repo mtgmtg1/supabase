@@ -85,7 +85,7 @@
     "tailwindcss-animate": "^1.0.6",
     "tailwindcss-radix": "^2.0.0",
     "yup": "^1.4.0",
-    "zod": "^3.22.3",
+    "zod": "^4.6.7",
     "react-accessible-treeview": "^2.8.3"
   },
   "devDependencies": {
@@ -114,7 +114,7 @@
     "common": "*",
     "config": "*",
     "copyfiles": "^2.4.1",
-    "glob": "^8.1.0",
+    "glob": "^15.0.3",
     "jest-environment-jsdom": "^29.7.0",
     "next": "*",
     "sql-formatter": "^12.2.0",

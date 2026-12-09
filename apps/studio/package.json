@@ -107,7 +107,7 @@
     "zxcvbn": "^4.4.2"
   },
   "devDependencies": {
-    "@aws-sdk/client-secrets-manager": "^3.410.0",
+    "@aws-sdk/client-secrets-manager": "^3.1188.0",
     "@storybook/addon-essentials": "^7.5.3",
     "@storybook/addon-interactions": "^7.5.3",
     "@storybook/addon-links": "^7.5.3",
